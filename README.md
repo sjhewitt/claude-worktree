@@ -53,6 +53,14 @@ chmod +x .cwt/setup
 
 If this file exists, `cwt` will **skip the default symlinks** and execute your script inside the new worktree instead.
 
+### Base Branch
+
+By default, new worktrees branch off of `HEAD`. To always branch from a specific starting point (e.g., `main`), set the `CWT_START_POINT` environment variable:
+
+```bash
+export CWT_START_POINT=main
+```
+
 **Example `.cwt/setup`:**
 
 ```bash
